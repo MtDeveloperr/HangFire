@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "JobScheduler.Api.Controller.JobController",
+    "Method": "EnqueueHttp",
+    "RelativePath": "api/jobs/http/enqueue",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "job",
+        "Type": "JobScheduler.Api.Domain.HttpJob",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JobScheduler.Api.Controller.JobController",
+    "Method": "StartLoop",
+    "RelativePath": "api/jobs/http/loop/start",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "key",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "seconds",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "job",
+        "Type": "JobScheduler.Api.Domain.HttpJob",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JobScheduler.Api.Controller.JobController",
+    "Method": "StopLoop",
+    "RelativePath": "api/jobs/http/loop/stop",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "key",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
